@@ -15,11 +15,12 @@
   <a href="https://sherin.dev/eb-mcp/"><img src="icons/eb-mcp@2x.png" width="32" height="32" alt="EB MCP" title="EB MCP"></a> &nbsp;
   <a href="https://sherin.dev/winnow/"><img src="icons/winnow@2x.png" width="32" height="32" alt="Winnow" title="Winnow"></a> &nbsp;
   <a href="https://sherin.dev/seine/"><img src="icons/seine@2x.png" width="32" height="32" alt="Seine" title="Seine"></a> &nbsp;
+  <a href="https://github.com/SherinBloemendaal/wii-disc-drawer"><img src="icons/wii-disc-drawer@2x.png" width="32" height="32" alt="Wii Disc Drawer" title="Wii Disc Drawer"></a> &nbsp;
   <a href="https://sherin.dev/webra/"><img src="icons/webra@2x.png" width="32" height="32" alt="WebRA" title="WebRA"></a>
 </p>
 
 <p align="center">
-  <a href="https://sherin.dev/tagwell/">Tagwell</a> · <a href="https://sherin.dev/moire/">Moire</a> · <a href="https://sherin.dev/varve/">Varve</a> · <a href="https://sherin.dev/chatkeep/">Chatkeep</a> · <a href="https://sherin.dev/shellops/">ShellOps</a> · <a href="https://sherin.dev/tresso/">Tresso</a> · <a href="https://sherin.dev/eb-mcp/">EB MCP</a> · <a href="https://sherin.dev/winnow/">Winnow</a> · <a href="https://sherin.dev/seine/">Seine</a> · <a href="https://sherin.dev/webra/">WebRA</a>
+  <a href="https://sherin.dev/tagwell/">Tagwell</a> · <a href="https://sherin.dev/moire/">Moire</a> · <a href="https://sherin.dev/varve/">Varve</a> · <a href="https://sherin.dev/chatkeep/">Chatkeep</a> · <a href="https://sherin.dev/shellops/">ShellOps</a> · <a href="https://sherin.dev/tresso/">Tresso</a> · <a href="https://sherin.dev/eb-mcp/">EB MCP</a> · <a href="https://sherin.dev/winnow/">Winnow</a> · <a href="https://sherin.dev/seine/">Seine</a> · <a href="https://github.com/SherinBloemendaal/wii-disc-drawer">Wii Disc Drawer</a> · <a href="https://sherin.dev/webra/">WebRA</a>
 </p>
 
 <p align="center"><a href="https://sherin.dev">sherin.dev</a></p>
